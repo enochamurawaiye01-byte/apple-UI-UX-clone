@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            background-color: #F5f5f7;
+        }
+        /* ------------------------------
+              APPLE TOP NAVIGATION BAR
+        ------------------------------ */
+        .top-nav {
+            background: #ffffff;
+            border-bottom: 1px solid #e5e5e5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 22px;
+            padding: 14px 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            font-size: 14px;
+        }
+
+        .top-nav li {
+            list-style: none;
+            opacity: 0.8;
+            cursor: pointer;
+            transition: 0.2s;
+            padding: 6px 10px;
+            border-radius: 8px;
+        }
+
+        .top-nav li:hover {
+            opacity: 1;
+            background: #f2f2f2;
+        }
+
+        .nav-icon {
+            font-size: 18px;
+            opacity: 0.8;
+            transition: 0.2s;
+        }
+
+        .nav-icon:hover {
+            opacity: 1;
+        }
+
+
+        /* ------------------------------
+                  SUB NAV
+        ------------------------------ */
+        .subnav {
+            background-color: rgb(236, 236, 236);
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 300px;
+            font-family: system-ui, -apple-system;
+        }
+
+        .subnav p a {
+            color: blue;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+
+        /* ------------------------------
+                  HERO SECTION
+        ------------------------------ */
+        .firstp {
+            background-image: url("ase-header-hero-offer-lastchance-202511_GEO_AMR.png");
+            height: 700px;
+            width: 100%;
+            color: white;
+            font-family: system-ui, -apple-system;
+            display: flex;
+            flex-direction: column;
+            justify-content: end;
+            align-items: center;
+        }
+
+        .firstp h1 {
+            font-size: 60px;
+            font-weight: 500;
+            position: relative;
+            top: 120px;
+        }
+
+        .firstp p {
+            font-size: 35px;
+            width: 1200px;
+            margin-top: 100px;
+            text-align: center;
+        }
+
+        .addc {
+            display: flex;
+            gap: 11px;
+        }
+
+        .addc a {
+            font-size: 25px;
+            color: blue;
+            text-decoration: none;
+        }
+
+        .addc img {
+            height: 30px;
+            border-radius: 20px;
+            border: ridge blue 1px;
+        }
+
+
+        /* ------------------------------
+                WHITE SECOND NAV
+        ------------------------------ */
+        .second-nav {
+            width: 100%;
+            background: #ffffff;
+            border-bottom: 1px solid #e5e5e5;
+            display: flex;
+            justify-content: center;
+            padding: 12px 0;
+            gap: 20px;
+        }
+
+        .second-nav a {
+            text-decoration: none;
+            color: #000;
+            font-size: 15px;
+            padding: 6px 10px;
+            transition: 0.2s;
+            border-radius: 8px;
+        }
+
+        .second-nav a:hover {
+            background: #f2f2f2;
+        }
+
+
+        /* ------------------------------
+                   GENERAL
+        ------------------------------ */
+        .bodi {
+            margin: 0;
+            padding: 0;
+            font-family: system-ui, -apple-system;
+        }
+
+        button {
+            background-color: #f5f5f7;
+            padding: 10px 20px;
+            border: ridge 1px black;
+            border-radius: 20px;
+            transition: 0.5s;
+            margin: 30px auto;
+            display: block;
+        }
+
+        button:hover {
+            background-color: black;
+            color: white;
+            border-color: white;
+        }
+
+
+        /* ------------------------------
+                 GRID PRODUCT CARDS
+        ------------------------------ */
+        .grid-container {
+            background-color: #F5f5f7;
+            display: grid;
+            grid-template-columns: repeat(3, 300px);
+            gap: 10px;
+            justify-content: center;
+            padding: 30px 0;
+        }
+
+        .card {
+            background: white;
+            border-radius: 5px;
+            padding: 15px;
+            height: 420px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .circles {
+            margin-top: 12px;
+            display: flex;
+            gap: 8px;
+        }
+
+        .circle {
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+        }
+
+        .p1 {
+            margin-top: 10px;
+            font-size: 12px;
+            color: brown;
+            text-align: center;
+        }
+
+        .p2 {
+            font-size: 16px;
+            font-weight: 500;
+            text-align: center;
+            margin-top: 4px;
+        }
+
+        .p3 {
+            font-size: 11px;
+            color: grey;
+            text-align: center;
+            margin-top: 3px;
+        }
+
+
+        /* ------------------------------
+                 OTHER SECTIONS
+        ------------------------------ */
+        .fone {
+            background-color: #F5f5f7;
+        }
+
+        .iphone {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .iphone img {
+            width: 500px;
+        }
+
+        .iphone3 img {
+            height: 330px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .white {
+            background-color: white;
+            border-radius: 10px;
+            width: 50%;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .apple-explore {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .ipad {
+            display: flex;
+            justify-content: center;
+            background-color: #F5f5f7;
+            gap: 20px;
+            padding: 40px 0;
+        }
+
+        .ipad img {
+            background-color: #F5f5f7;
+            height: 400px;
+        }
+
+        .aseheader {
+            background-color: #F5f5f7;
+            height: 500px;
+            position: relative;
+            top: 60px;
+        }
+
+        .ase_product {
+            background-color: #F5f5f7;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            padding: 30px 0;
+        }
+
+        .ase_product img {
+            height: 400px;
+            width: 340px;
+            border-radius: 10px;
+        }
+           .body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        padding: 20px;
+        background-color: #f5f5f7;
+    }
+
+    .faq-container {
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    .faq-item {
+        background: white;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        border: 1px solid #ddd;
+        overflow: hidden;
+    }
+
+    /* Hide the checkbox */
+    .faq-item input {
+        display: none;
+    }
+
+    /* Question styling */   
+    .faq-item label {
+        display: block;
+        padding: 15px 20px;
+        cursor: pointer;
+        font-weight: 600;
+        position: relative;
+    }
+
+    /* Add a "+" icon */
+    .faq-item label::after {
+        content: "+";
+        position: absolute;
+        right: 20px;
+        font-size: 18px;
+        transition: transform 0.3s;
+    }
+
+    /* Rotate "+" when checked */
+    .faq-item input:checked + label::after {
+        transform: rotate(45deg);
+    }
+
+    /* Answer styling */
+    .faq-item .answer {
+        max-height: 0;
+        overflow: hidden;
+        padding: 0 20px;
+        background: #fafafa;
+        transition: max-height 0.3s ease, padding 0.3s ease;
+    }
+
+    /* Show answer when checked */
+    .faq-item input:checked ~ .answer {
+        max-height: 1000px; /* large value to fit content */
+        padding: 15px 20px;
+    }
+
+    .answer p {
+        margin: 0 0 10px 0;
+        line-height: 1.5;
+    }
+    .white img{
+        height: 100px;
+    }
+    .footer {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    footer {
+        background-color: #f5f5f7;
+        color: #6e6e73;
+        padding: 40px 20px;
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    footer a {
+        color: #6e6e73;
+        text-decoration: none;
+    }
+
+    footer a:hover {
+        text-decoration: underline;
+    }
+
+    .footer-section {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .footer-columns {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .footer-column {
+        flex: 1 1 200px;
+        min-width: 150px;
+    }
+
+    .footer-column h4 {
+        font-size: 14px;
+        font-weight: 600;
+        margin-bottom: 10px;
+        color: #1d1d1f;
+    }
+
+    .footer-column ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .footer-column ul li {
+        margin-bottom: 8px;
+    }
+
+    .legal {
+        margin-top: 30px;
+        border-top: 1px solid #d2d2d7;
+        padding-top: 20px;
+        font-size: 11px;
+        color: #6e6e73;
+    }
+
+    .legal a {
+        margin-right: 15px;
+    }
+
+    @media (max-width: 768px) {
+        .footer-columns {
+            flex-direction: column;
+        }
+    }
+             .plenty-text{
+                font-size: 12px;
+                margin-left: 150px;
+                font-family: Arial, Helvetica, sans-serif;
+                color: grey;
+             }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- APPLE NAV -->
+    <ul class="top-nav">
+        <li class="nav-icon"></li>
+        <li>Store</li>
+        <li>Mac</li>
+        <li>iPad</li>
+        <li>iPhone</li>
+        <li>Watch</li>
+        <li>Vision</li>
+        <li>AirPods</li>
+        <li>TV & Home</li>
+        <li>Entertainment</li>
+        <li>Accessories</li>
+        <li>Support</li>
+        <li class="nav-icon">🔍</li>
+        <li class="nav-icon">🛍️</li>
+    </ul>
+
+
+    <!-- SUBNAV -->
+    <div class="subnav">
+        <h3>The Apple Store Shopping</h3>
+        <p>Free two-day delivery &nbsp; <a href="#">Find a store</a></p>
+    </div>
+
+
+    <!-- HERO -->
+    <div class="firstp">
+
+        <h1>The countdown has started up.</h1>
+
+        <p>From November 28 through December 1, get an Apple Gift Card up to $250 * when you buy an eligible product. Only at Apple.</p>
+
+        <span class="addc">
+            <a class="add" href="#">Add to calendar</a>
+            <img src="download.png" alt="">
+        </span>
+
+        <div class="second-nav">
+            <a href="#">iPhone</a>
+            <a href="#">iPad</a>
+            <a href="#">Mac</a>
+            <a href="#">Watch</a>
+            <a href="#">AirPods</a>
+            <a href="#">TV & Home</a>
+            <a href="#">Beats</a>
+            <a href="#">Accessories</a>
+        </div>
+
+    </div>
+
+
+    <!-- SECTION — iPHONE -->
+    <div class="fone">
+
+        <div class="iphone3">
+            <img src="buy-your-phone.png" alt="">
+        </div>
+
+        <div class="iphone">
+            <img src="iphone1.png" alt="">
+            <img src="iphone2.png" alt="">
+        </div>
+
+        <button>Shop iPhone</button>
+
+        <div class="white">
+            <div class="apple-explore">
+                <img src="ase-carriers-202511.png" alt="">
+                <h3>
+                    Save on the latest iPhone models with carrier deals.
+                    <p>Explore all carrier deals at Apple ></p>
+                </h3>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- SECTION — iPAD -->
+    <div class="ipad">
+        <img src="ase-header-ipad-202511_GEO_AMR.png" class="aseheader" alt="">
+        <img src="Screenshot 2025-12-01 224209.png" class="ipadd" alt="">
+    </div>
+
+    <div class="ase_product">
+        <img src="ase-offer-product-ipad-air-202511.png" alt="">
+        <img src="ase-offer-product-ipad-a16-202511.png" alt="">
+        <img src="ase-offer-product-ipad-mini-202511.png" alt="">
+    </div>
+
+    <button>Shop iPad</button>
+
+
+    <!-- GRID CARDS -->
+     <div class="bodi"></div>
+    <div class="grid-container">
+
+        <div class="card">
+            <img src="ase-offer-product-mbp-m4pro-202511.png" alt="">
+            <div class="circles">
+                <div class="circle" style="background:red;"></div>
+                <div class="circle" style="background:blue;"></div>
+                <div class="circle" style="background:green;"></div>
+                <div class="circle" style="background:orange;"></div>
+            </div>
+            <p class="p1">Paragraph One (12px brown)</p>
+            <p class="p2">Paragraph Two (16px)</p>
+            <p class="p3">Paragraph Three (11px grey)</p>
+        </div>
+
+        <div class="card">
+            <img src="ase-offer-product-mbp-m4pro-202511.png" alt="">
+            <div class="circles">
+                <div class="circle" style="background:red;"></div>
+                <div class="circle" style="background:blue;"></div>
+                <div class="circle" style="background:green;"></div>
+                <div class="circle" style="background:orange;"></div>
+            </div>
+            <p class="p1">Paragraph One (12px brown)</p>
+            <p class="p2">Paragraph Two (16px)</p>
+            <p class="p3">Paragraph Three (11px grey)</p>
+        </div>
+
+        <div class="card">
+            <img src="ase-offer-product-mba15-m1-202511.png" alt="">
+            <div class="circles">
+                <div class="circle" style="background:red;"></div>
+                <div class="circle" style="background:blue;"></div>
+                <div class="circle" style="background:green;"></div>
+                <div class="circle" style="background:orange;"></div>
+            </div>
+            <p class="p1">Paragraph One (12px brown)</p>
+            <p class="p2">Paragraph Two (16px)</p>
+            <p class="p3">Paragraph Three (11px grey)</p>
+        </div>
+
+        <div class="card">
+            <img src="ase-offer-product-mbp-m4pro-202511.png" alt="">
+            <div class="circles">
+                <div class="circle" style="background:red;"></div>
+                <div class="circle" style="background:blue;"></div>
+                <div class="circle" style="background:green;"></div>
+                <div class="circle" style="background:orange;"></div>
+            </div>
+            <p class="p1">Paragraph One (12px brown)</p>
+            <p class="p2">Paragraph Two (16px)</p>
+            <p class="p3">Paragraph Three (11px grey)</p>
+        </div>
+
+        <div class="card">
+            <img src="ase-offer-product-mba-202511.png" alt="">
+            <div class="circles">
+                <div class="circle" style="background:red;"></div>
+                <div class="circle" style="background:blue;"></div>
+                <div class="circle" style="background:green;"></div>
+                <div class="circle" style="background:orange;"></div>
+            </div>
+            <p class="p1">Paragraph One (12px brown)</p>
+            <p class="p2">Paragraph Two (16px)</p>
+            <p class="p3">Paragraph Three (11px grey)</p>
+        </div>
+
+        <div class="card">
+            <img src="ase-offer-product-mac-mini-202511.png" alt="">
+            <div class="circles">
+                <div class="circle" style="background:red;"></div>
+                <div class="circle" style="background:blue;"></div>
+                <div class="circle" style="background:green;"></div>
+                <div class="circle" style="background:orange;"></div>
+            </div>
+            <p class="p1">Paragraph One (12px brown)</p>
+            <p class="p2">Paragraph Two (16px)</p>
+            <p class="p3">Paragraph Three (11px grey)</p>
+        </div>
+
+    </div>
+    </div>
+  <div class="body">
+     <div class="faq-container">
+
+    <div class="faq-item">
+        <input type="checkbox" id="faq1">
+        <label for="faq1">1. Is Apple offering Black Friday and Cyber Monday discounts for 2025?</label>
+        <div class="answer">
+            <p>Yes. Apple is offering a four-day Apple Store Shopping Event from Black Friday through Cyber Monday. Eligible purchasers can get an Apple Gift Card up to $250 Footnote * with the purchase of an eligible product. This event applies to select iPhone, iPad, Mac, Apple Watch, AirPods, TV & Home, Beats, and accessories.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <input type="checkbox" id="faq2">
+        <label for="faq2">2. When is the Apple Store Shopping Event?</label>
+        <div class="answer">
+            <p>The 2025 Apple Store Shopping Event runs from November 28, 2025, through December 1, 2025. It begins on Black Friday at 12:00 a.m. PST and continues through the end of Cyber Monday, 11:59 p.m. PST, in stores and online.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <input type="checkbox" id="faq3">
+        <label for="faq3">3. Why shop directly with Apple on Black Friday and Cyber Monday?</label>
+        <div class="answer">
+            <p>Shopping directly with Apple gets you:</p>
+            <ul>
+                <li>An official Apple Gift Card when you purchase an eligible product</li>
+                <li>The latest models and opportunity to purchase AppleCare</li>
+                <li>Free delivery or in-store pickup</li>
+                <li>Financing opportunities with Apple Card Monthly Installments</li>
+                <li>Expert setup and personalized support from Apple Specialists</li>
+            </ul>
+        </div>
+    </div>
+    <div class="faq-item">
+        <input type="checkbox" id="faq4">
+        <label for="faq4">4. Which Apple products are included in the Apple Store Shopping Event?</label>
+        <div class="answer">
+            <p>iPhone: iPhone 16 and iPhone 16e</p>
+            <p>iPad: iPad Air, iPad (A16), and iPad mini</p>
+            <p>Mac: MacBook Pro (M4 Pro or M4 Max chip), MacBook Air, iMac, and Mac mini</p>
+            <p>Apple Watch: Apple Watch Series 11 and Apple Watch SE 3</p>
+            <p>AirPods: AirPods Max, AirPods Pro 3, and AirPods 4</p>
+            <p>TV & Home: HomePod and Apple TV 4K</p>
+            <p>Beats: Beats Studio Pro, Powerbeats Pro 2, Beats Solo 4, Beats Studio Buds +, and Beats Pill</p>
+            <p>Accessories: Magic Keyboard for iPad Air, Magic Keyboard Folio for iPad (A16), and Apple Pencil Pro</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <input type="checkbox" id="faq5">
+        <label for="faq5">5. Can I shop the Apple Store Shopping Event online and in stores?</label>
+        <div class="answer">
+            <p>Yes. The Apple Store Shopping Event runs online and at Apple Store locations. You can choose free shipping, receive same-day delivery in select areas for an additional fee, or reserve for in-store pickup.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <input type="checkbox" id="faq6">
+        <label for="faq6">6. Are Apple Gift Cards discounted during the Apple Store Shopping Event?</label>
+        <div class="answer">
+            <p>Apple does not discount Apple Gift Cards. However, you can get an Apple Gift Card up to $250 Footnote * when you purchase an eligible product during the Apple Store Shopping Event.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <input type="checkbox" id="faq7">
+        <label for="faq7">7. How does the Apple Store Shopping Event work?</label>
+        <div class="answer">
+            <p>During the Apple Store Shopping Event, buying an eligible product gets you an Apple Gift Card (amount varies by product). For accounting purposes, the value of the Apple Gift Card is applied as a discount off the eligible product, but customers are charged for both the eligible product and the Apple Gift Card. You can use this gift card toward future Apple purchases like devices, accessories, subscriptions, and more. This promotion is available online and at Apple Store locations.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <input type="checkbox" id="faq8">
+        <label for="faq8">8. Can I use an Apple Gift Card on Apple Store Shopping Event purchases?</label>
+        <div class="answer">
+            <p>Yes. You can pay with an Apple Gift Card during the Apple Store Shopping Event for eligible purchases, whether you shop online or in a store. However, the Apple Gift Card received as part of the Apple Store Shopping Event can only be applied toward future Apple purchases, not the Apple Store Shopping Event purchase.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <input type="checkbox" id="faq9">
+        <label for="faq9">9. What is Apple’s return policy for Apple Store Shopping Event purchases?</label>
+        <div class="answer">
+            <p>Apple will extend its holiday return policy for eligible purchases made during the Apple Store Shopping Event. In 2025, eligible products bought between November 12 and December 25 can be returned through January 8, 2026. iPhone purchases that are carrier financed with T-Mobile or Verizon are not eligible for extended returns and are subject to the standard return policy.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <input type="checkbox" id="faq10">
+        <label for="faq10">10. Can I finance purchases during the Apple Store Shopping Event?</label>
+        <div class="answer">
+            <p>Yes. Apple offers Apple Card Monthly Installments and other financing options during the event. Financing lets you spread payments over time, and eligible purchases (excluding iPhone) still qualify for the Apple Store Shopping Event.</p>
+        </div>
+    </div>
+ </div>
+  </div>
+     
+    <div class="plenty-text">
+        <p> 
+         * Offer valid on qualifying purchases of Eligible Products (excludes carrier-connected iPhone purchases) from November 28, 2025, to December 1, 2025, at a Qualifying <br> Location. Gift card values may vary by Eligible Product. Offer subject to availability. While supplies last. Qualifying purchases can receive a discount equal to the value of the <br> Apple Gift Card (depending on their purchase) off the price of the Eligible Product, but will be charged for all items in their cart, including the Apple Gift Card. Additional <br>restrictions apply. View full terms and conditions of offer <a href="" class="here">here.</a> <br><br>
+
+        1. Financing available to qualified customers, subject to credit approval and credit limit, and requires you to     select Apple Card Monthly Installments (ACMI) as your payment <br>type at checkout at Apple. Financing terms vary by product. Taxes and shipping on items purchased using ACMI are subject to your card’s variable APR, not the ACMI 0% <br> APR. ACMI is not available for purchases made at special storefronts or when using such special discounts in-store at Apple, except ACMI is available at the Education <br>storefront and with the Education discount. The last month’s payment for each product will be the product’s purchase price, less all other payments at the monthly <br>payment amount. ACMI is subject to change at any time for any reason, including but not limited to installment term lengths and eligible products. See the <a href="" class="here">Apple Card <br>Customer Agreement </a>for more information about ACMI. <br><br>
+        2. Trade-in values will vary based on the condition, year, and configuration of your eligible trade-in device. Not  all devices are eligible for credit. You must be at least the age <br>of majority to be eligible to trade in for credit or for an Apple Gift Card. Trade-in value may be applied toward qualifying new device purchase, or added to an Apple Gift Card. <br>Actual value awarded is based on receipt of a qualifying device matching <br>the description provided when estimate was made. Sales tax may be assessed on full value <br>of a new device purchase. In-store trade-in requires presentation of a valid photo ID (local law may require saving this information). Offer may not be available in all stores, <br>and may vary between in-store and online trade-in. Some stores may have additional requirements. Apple or its trade-in partners reserve the right to refuse, cancel, or <br>limit quantity of any trade-in transaction for any reason. More details are available from Apple’s trade-in partner for trade-in and recycling of eligible devices. Restrictions <br>and limitations may apply. <br><br><br>
+        To access and use all Apple Card features and products available only to Apple Card users, you must add Apple Card to Wallet on an iPhone or iPad that supports and has the <br>latest version of iOS or iPadOS. Apple Card is subject to credit approval, available only for qualifying applicants in the United States, and issued by Goldman Sachs Bank USA, <br>Salt Lake City Branch. <br><br>
+
+        Apple Payments Services LLC, a subsidiary of Apple Inc., is a service provider of Goldman Sachs Bank USA for Apple Card and Savings accounts. Neither Apple Inc. nor Apple <br>Payments Services LLC is a bank. <br><br>
+
+        All communications from Apple and Goldman Sachs Bank USA about Apple Card (including transactional and marketing communications) and customer service support are <br>available in English. Certain communications about Apple Card can be viewed in another language depending on your device language settings. If you reside in the U.S. Virgin <br>Islands, American Samoa, Guam, Northern Mariana Islands, or U.S. Minor Outlying Islands, please call Goldman Sachs at 877-255-5923 with questions about Apple Card. <br><br>
+
+        We approximate your location from your internet IP address by matching it to a geographic region or from the location entered during your previous visit to Apple.</p>
+    </div>
+<footer>
+    <div class="footer">
+    <div class="footer-section">
+        <div class="footer-columns">
+            <!-- Apple Store Links -->
+            <div class="footer-column">
+                <h4>Apple Store Shopping Event</h4>
+                <ul>
+                    <li><a href="#">Offer valid on qualifying purchases...</a></li>
+                    <li><a href="#">Financing details with Apple Card Monthly Installments</a></li>
+                    <li><a href="#">Trade-in program details</a></li>
+                    <li><a href="#">Apple Card eligibility and requirements</a></li>
+                    <li><a href="#">Apple Payments Services LLC info</a></li>
+                    <li><a href="#">Location approximation and IP address</a></li>
+                </ul>
+            </div>
+
+            <!-- Shop and Learn -->
+            <div class="footer-column">
+                <h4>Shop and Learn</h4>
+                <ul>
+                    <li><a href="#">Store</a></li>
+                    <li><a href="#">Mac</a></li>
+                    <li><a href="#">iPad</a></li>
+                    <li><a href="#">iPhone</a></li>
+                    <li><a href="#">Watch</a></li>
+                    <li><a href="#">Vision</a></li>
+                    <li><a href="#">AirPods</a></li>
+                    <li><a href="#">TV & Home</a></li>
+                    <li><a href="#">AirTag</a></li>
+                    <li><a href="#">Accessories</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                </ul>
+            </div>
+
+            <!-- Wallet & Apple Card -->
+            <div class="footer-column">
+                <h4>Apple Wallet</h4>
+                <ul>
+                    <li><a href="#">Wallet</a></li>
+                    <li><a href="#">Apple Card</a></li>
+                    <li><a href="#">Apple Pay</a></li>
+                    <li><a href="#">Apple Cash</a></li>
+                </ul>
+            </div>
+
+            <!-- Account & Entertainment -->
+            <div class="footer-column">
+                <h4>Account & Entertainment</h4>
+                <ul>
+                    <li><a href="#">Manage Your Apple Account</a></li>
+                    <li><a href="#">Apple Store Account</a></li>
+                    <li><a href="#">iCloud.com</a></li>
+                    <li><a href="#">Apple One</a></li>
+                    <li><a href="#">Apple TV</a></li>
+                    <li><a href="#">Apple Music</a></li>
+                    <li><a href="#">Apple Arcade</a></li>
+                    <li><a href="#">Apple Fitness+</a></li>
+                    <li><a href="#">Apple News+</a></li>
+                    <li><a href="#">Apple Podcasts</a></li>
+                    <li><a href="#">Apple Books</a></li>
+                    <li><a href="#">App Store</a></li>
+                </ul>
+            </div>
+
+            <!-- Services & More -->
+            <div class="footer-column">
+                <h4>Services & More</h4>
+                <ul>
+                    <li><a href="#">Find a Store</a></li>
+                    <li><a href="#">Genius Bar</a></li>
+                    <li><a href="#">Today at Apple</a></li>
+                    <li><a href="#">Apple Camp</a></li>
+                    <li><a href="#">Certified Refurbished</a></li>
+                    <li><a href="#">Apple Trade In</a></li>
+                    <li><a href="#">Financing</a></li>
+                    <li><a href="#">Carrier Deals at Apple</a></li>
+                    <li><a href="#">Order Status</a></li>
+                    <li><a href="#">Shopping Help</a></li>
+                </ul>
+            </div>
+
+            <!-- Business, Education & Government -->
+            <div class="footer-column">
+                <h4>Business, Education & Government</h4>
+                <ul>
+                    <li><a href="#">Apple and Business</a></li>
+                    <li><a href="#">Shop for Business</a></li>
+                    <li><a href="#">Apple and Education</a></li>
+                    <li><a href="#">Shop for K-12</a></li>
+                    <li><a href="#">Shop for College</a></li>
+                    <li><a href="#">Apple in Healthcare</a></li>
+                    <li><a href="#">Health on Apple Watch</a></li>
+                    <li><a href="#">Health Records on iPhone</a></li>
+                    <li><a href="#">Shop for Government</a></li>
+                    <li><a href="#">Shop for Veterans and Military</a></li>
+                </ul>
+            </div>
+
+            <!-- About Apple -->
+            <div class="footer-column">
+                <h4>About Apple</h4>
+                <ul>
+                    <li><a href="#">Apple Values</a></li>
+                    <li><a href="#">Accessibility</a></li>
+                    <li><a href="#">Education</a></li>
+                    <li><a href="#">Environment</a></li>
+                    <li><a href="#">Inclusion and Diversity</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Racial Equity and Justice</a></li>
+                    <li><a href="#">Supply Chain</a></li>
+                    <li><a href="#">About Apple</a></li>
+                    <li><a href="#">Newsroom</a></li>
+                    <li><a href="#">Apple Leadership</a></li>
+                    <li><a href="#">Career Opportunities</a></li>
+                    <li><a href="#">Investors</a></li>
+                    <li><a href="#">Ethics & Compliance</a></li>
+                    <li><a href="#">Events</a></li>
+                    <li><a href="#">Contact Apple</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="legal">
+            <p>More ways to shop: Find an Apple Store or other retailer near you. Or call 1‑800‑MY‑APPLE.</p>
+            <p>United States</p>
+            <p>Copyright © 2025 Apple Inc. All rights reserved. <a href="#">Privacy Policy</a> <a href="#">Terms of Use</a> <a href="#">Sales and Refunds</a> <a href="#">Legal</a> <a href="#">Site Map</a></p>
+        </div>
+    </div>
+    </div>
+</footer>
+</body>
+</html>
